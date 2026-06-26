@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guía Interactiva - La Observación - Colegio Escolaris</title>
+  
+  <!-- Tailwind CSS para diseño rápido, moderno y responsivo -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- FontAwesome para íconos interactivos de soporte -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            escolarisNaranja: '#db6015',
+            escolarisAmarillo: '#f7be00',
+            escolarisAzul: '#244b5a',
+            escolarisRojo: '#993921',
+            escolarisFondo: '#f0f8ff',
+          },
+          fontFamily: {
+            sans: ['"Segoe UI"', 'Tahoma', 'Geneva', 'Verdana', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Transiciones suaves entre diapositivas */
+    .slide {
+      transition: opacity 0.4s ease-in-out, transform 0.4s ease-in-out;
+    }
+    .slide-hidden {
+      opacity: 0;
+      transform: scale(0.97);
+      pointer-events: none;
+      display: none;
+    }
+    .slide-active {
+      opacity: 1;
+      transform: scale(1);
+      display: flex;
+    }
+    /* Estilo de scrollbars suaves */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-thumb {
+      background-color: #244b5a;
+      border-radius: 3px;
+    }
+  </style>
+</head>
+<body class="bg-slate-900 flex items-center justify-center min-h-screen p-2 md:p-6 select-none">
+
+  <!-- Contenedor Principal con Relación de Aspecto de Presentación (16:9) optimizado para iFrame -->
+  <div id="presentation-container" class="relative w-full max-w-5xl aspect-[16/9] bg-escolarisFondo rounded-3xl shadow-2xl overflow-hidden border-4 border-escolarisAzul flex flex-col justify-between">
+    
+    <!-- Header Institucional - Colegio Escolaris -->
+    <header class="bg-escolarisAzul text-white px-8 py-3 flex justify-between items-center z-10 border-b-4 border-escolarisAmarillo">
+      <div class="flex items-center gap-3">
+        <!-- Logotipo Simulado Colegio Escolaris -->
+        <div class="bg-escolarisNaranja p-1.5 rounded-lg flex items-center justify-center">
+          <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+          </svg>
+        </div>
+        <span class="font-bold tracking-wider text-sm md:text-base">COLEGIO ESCOLARIS</span>
+      </div>
+      <div class="text-xs md:text-sm font-semibold text-escolarisAmarillo flex items-center gap-2">
+        <span>Ciencias Naturales • 6° Primaria</span>
+        <span class="bg-escolarisNaranja text-white px-2.5 py-0.5 rounded-full text-xs font-bold">L-21</span>
+      </div>
+    </header>
+
+    <!-- ÁREA DE CONTENIDO (Diapositivas) -->
+    <main class="flex-grow relative overflow-y-auto overflow-x-hidden p-6 md:p-10 flex flex-col justify-center items-center">
+
+      <!-- ==================== 1️⃣ PORTADA ==================== -->
+      <section id="slide-1" class="slide slide-active flex-col items-center justify-center text-center space-y-6 w-full h-full">
+        <div class="space-y-2">
+          <span class="text-escolarisNaranja font-bold tracking-widest text-xs md:text-sm uppercase bg-orange-100 px-4 py-1 rounded-full">¡Bienvenidos Exploradores!</span>
+          <h1 class="text-3xl md:text-5xl font-black text-escolarisAzul">La Observación</h1>
+          <p class="text-escolarisRojo font-bold text-base md:text-xl">Lección 21: El súper poder de mirar con ojos de científico</p>
+        </div>
+
+        <!-- Ilustración SVG Científico Niño -->
+        <div class="w-40 md:w-56 h-40 md:h-56 text-escolarisAzul">
+          <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full mx-auto">
+            <!-- Background circle -->
+            <circle cx="100" cy="100" r="80" fill="#f7be00" fill-opacity="0.2"/>
+            <!-- Lupa y planta -->
+            <path d="M70 120 C70 90, 130 90, 130 120" stroke="#244b5a" stroke-width="8" stroke-linecap="round"/>
+            <rect x="95" y="120" width="10" height="40" rx="5" fill="#993921"/>
+            <!-- Lupa lente -->
+            <circle cx="100" cy="80" r="35" fill="#f0f8ff" stroke="#244b5a" stroke-width="8"/>
+            <circle cx="100" cy="80" r="25" fill="#db6015" fill-opacity="0.15"/>
+            <!-- Planta brotando -->
+            <path d="M100 115 V80" stroke="#db6015" stroke-width="6" stroke-linecap="round"/>
+            <path d="M100 95 Q115 90 120 100" stroke="#db6015" stroke-width="5" stroke-linecap="round" fill="#f7be00"/>
+            <path d="M100 85 Q85 80 80 90" stroke="#db6015" stroke-width="5" stroke-linecap="round" fill="#f7be00"/>
+            <!-- Destellos de descubrimiento -->
+            <path d="M145 50 L155 40" stroke="#db6015" stroke-width="4" stroke-linecap="round"/>
+            <path d="M55 50 L45 40" stroke="#db6015" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+        </div>
+
+        <p class="text-gray-600 text-sm md:text-lg max-w-2xl font-medium">
+          ¿Sabías que los más grandes inventos de la humanidad comenzaron con una simple pregunta al observar algo curioso? ¡Vamos a descubrirlo!
+        </p>
+      </section>
+
+      <!-- ==================== 2️⃣ OBJETIVOS DE APRENDIZAJE ==================== -->
+      <section id="slide-2" class="slide slide-hidden flex-col justify-center space-y-6 w-full h-full">
+        <h2 class="text-2xl md:text-3.5xl font-extrabold text-escolarisAzul border-l-8 border-escolarisNaranja pl-4">Nuestra Ruta de Aprendizaje</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 w-full max-w-4xl mx-auto">
+          <!-- Objetivo 1 -->
+          <div class="bg-white p-5 rounded-2xl border-b-4 border-escolarisNaranja shadow-md flex flex-col items-center text-center space-y-3">
+            <div class="w-12 h-12 rounded-full bg-orange-100 flex items-center justify-center text-escolarisNaranja text-xl font-bold">1</div>
+            <h3 class="font-bold text-escolarisAzul">Entender el Método</h3>
+            <p class="text-sm text-gray-600">Comprender la diferencia exacta entre mirar de pasada y observar científicamente.</p>
+          </div>
+          <!-- Objetivo 2 -->
+          <div class="bg-white p-5 rounded-2xl border-b-4 border-escolarisAmarillo shadow-md flex flex-col items-center text-center space-y-3">
+            <div class="w-12 h-12 rounded-full bg-yellow-100 flex items-center justify-center text-escolarisAmarillo text-xl font-bold">2</div>
+            <h3 class="font-bold text-escolarisAzul">Clasificar Datos</h3>
+            <p class="text-sm text-gray-600">Aprender a separar datos cualitativos (cualidades) de cuantitativos (cantidades).</p>
+          </div>
+          <!-- Objetivo 3 -->
+          <div class="bg-white p-5 rounded-2xl border-b-4 border-escolarisRojo shadow-md flex flex-col items-center text-center space-y-3">
+            <div class="w-12 h-12 rounded-full bg-red-100 flex items-center justify-center text-escolarisRojo text-xl font-bold">3</div>
+            <h3 class="font-bold text-escolarisAzul">Usar Herramientas</h3>
+            <p class="text-sm text-gray-600">Reconocer qué instrumentos amplifican y potencian la capacidad de nuestros sentidos.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 3️⃣ ACTIVACIÓN DE CONOCIMIENTOS PREVIOS ==================== -->
+      <section id="slide-3" class="slide slide-hidden flex-col justify-center space-y-6 w-full h-full">
+        <h2 class="text-2xl md:text-3.5xl font-extrabold text-escolarisAzul border-l-8 border-escolarisNaranja pl-4">¿Qué tan atento estás hoy?</h2>
+        <p class="text-gray-600 text-sm md:text-base">Haz clic en cada lupa para activar tus sentidos antes de empezar la lección científica:</p>
+        
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 w-full max-w-3xl mx-auto">
+          <!-- Sentido 1 -->
+          <button onclick="revealSensory('vista', '¡Exacto! Usamos los ojos para detectar formas, colores y movimientos increíbles en la naturaleza.')" class="bg-white hover:bg-orange-50 p-4 rounded-xl shadow-md border-2 border-gray-100 focus:outline-none transition flex flex-col items-center gap-2">
+            <div class="w-10 h-10 rounded-full bg-escolarisFondo flex items-center justify-center text-escolarisAzul"><i class="fa-solid fa-eye text-lg"></i></div>
+            <span class="font-bold text-escolarisAzul text-sm">Vista</span>
+          </button>
+          <!-- Sentido 2 -->
+          <button onclick="revealSensory('tacto', '¡Muy bien! Tus dedos y piel te indican si un objeto es liso, rugoso, frío, tibio o extremadamente suave.')" class="bg-white hover:bg-orange-50 p-4 rounded-xl shadow-md border-2 border-gray-100 focus:outline-none transition flex flex-col items-center gap-2">
+            <div class="w-10 h-10 rounded-full bg-escolarisFondo flex items-center justify-center text-escolarisAzul"><i class="fa-solid fa-hand text-lg"></i></div>
+            <span class="font-bold text-escolarisAzul text-sm">Tacto</span>
+          </button>
+          <!-- Sentido 3 -->
+          <button onclick="revealSensory('oido', '¡Increíble! El sonido del viento, el cantar de las aves o el crujido de las hojas aportan datos valiosos.')" class="bg-white hover:bg-orange-50 p-4 rounded-xl shadow-md border-2 border-gray-100 focus:outline-none transition flex flex-col items-center gap-2">
+            <div class="w-10 h-10 rounded-full bg-escolarisFondo flex items-center justify-center text-escolarisAzul"><i class="fa-solid fa-ear-listen text-lg"></i></div>
+            <span class="font-bold text-escolarisAzul text-sm">Oído</span>
+          </button>
+          <!-- Sentido 4 -->
+          <button onclick="revealSensory('olfato', '¡Correcto! Los olores nos alertan de sustancias químicas o nos describen un ecosistema como un bosque.')" class="bg-white hover:bg-orange-50 p-4 rounded-xl shadow-md border-2 border-gray-100 focus:outline-none transition flex flex-col items-center gap-2">
+            <div class="w-10 h-10 rounded-full bg-escolarisFondo flex items-center justify-center text-escolarisAzul"><i class="fa-solid fa-nose-blur text-lg"></i></div>
+            <span class="font-bold text-escolarisAzul text-sm">Olfato</span>
+          </button>
+        </div>
+
+        <div id="sensory-feedback" class="bg-white border-2 border-escolarisNaranja rounded-xl p-4 text-center text-escolarisAzul font-semibold max-w-xl mx-auto h-16 flex items-center justify-center">
+          Haz clic en cualquiera de los sentidos de arriba para ver su rol en la observación.
+        </div>
+      </section>
+
+      <!-- ==================== 4️⃣ PALABRAS CLAVE ==================== -->
+      <section id="slide-4" class="slide slide-hidden flex-col justify-center space-y-6 w-full h-full">
+        <h2 class="text-2xl md:text-3.5xl font-extrabold text-escolarisAzul border-l-8 border-escolarisNaranja pl-4">Vocabulario del Científico</h2>
+        <p class="text-gray-600 text-sm md:text-base">Toca cada tarjeta para revelar su concepto clave de la lección:</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 w-full max-w-4xl mx-auto">
+          <!-- Palabra 1 -->
+          <div onclick="toggleCard(this)" class="bg-white p-6 rounded-2xl shadow-lg border-l-4 border-escolarisNaranja cursor-pointer hover:shadow-xl transition transform hover:-translate-y-1">
+            <div class="flex justify-between items-center mb-2">
+              <span class="text-escolarisNaranja font-bold text-lg md:text-xl">1. Datos Cualitativos</span>
+              <i class="fa-solid fa-circle-info text-escolarisAzul"></i>
+            </div>
+            <p class="text-gray-600 font-medium text-sm md:text-base">Aquellas observaciones descriptivas que no se pueden medir con números exactos.</p>
+            <div class="mt-3 text-xs font-bold text-escolarisAzul bg-blue-50 px-2 py-1 rounded inline-block">Ejemplo: "La manzana es dulce y de color carmín."</div>
+          </div>
+          <!-- Palabra 2 -->
+          <div onclick="toggleCard(this)" class="bg-white p-6 rounded-2xl shadow-lg border-l-4 border-escolarisAmarillo cursor-pointer hover:shadow-xl transition transform hover:-translate-y-1">
+            <div class="flex justify-between items-center mb-2">
+              <span class="text-escolarisAmarillo font-bold text-lg md:text-xl">2. Datos Cuantitativos</span>
+              <i class="fa-solid fa-circle-info text-escolarisAzul"></i>
+            </div>
+            <p class="text-gray-600 font-medium text-sm md:text-base">Observaciones precisas que involucran conteos, números y mediciones exactas.</p>
+            <div class="mt-3 text-xs font-bold text-escolarisAzul bg-blue-50 px-2 py-1 rounded inline-block">Ejemplo: "La planta creció 4 centímetros en 2 semanas."</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 5️⃣ CONTENIDO PRINCIPAL ==================== -->
+      <section id="slide-5" class="slide slide-hidden flex-col justify-center space-y-4 w-full h-full">
+        <h2 class="text-2xl md:text-3.5xl font-extrabold text-escolarisAzul border-l-8 border-escolarisNaranja pl-4">Mirar vs. Observar</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 w-full max-w-4xl items-center">
+          <div class="space-y-4 text-sm md:text-base text-gray-700">
+            <p class="font-medium">
+              A menudo pensamos que <b class="text-escolarisNaranja">mirar</b> y <b class="text-escolarisAzul">observar</b> son exactamente lo mismo, pero en el mundo de la ciencia hay una diferencia gigantesca:
+            </p>
+            <ul class="space-y-3">
+              <li class="flex items-start gap-3">
+                <span class="text-escolarisRojo mt-1"><i class="fa-solid fa-circle-xmark"></i></span>
+                <div><b>Mirar:</b> Es un acto pasivo. Tus ojos reciben luz, pero tu cerebro no busca detalles ni registra información detallada.</div>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-emerald-600 mt-1"><i class="fa-solid fa-circle-check"></i></span>
+                <div><b>Observar:</b> Es un acto activo y voluntario. Analizas, comparas, buscas patrones, utilizas herramientas y tomas notas minuciosas.</div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Infografía Ilustrativa SVG -->
+          <div class="bg-white p-4 rounded-2xl shadow-inner border-2 border-escolarisAmarillo">
+            <svg viewBox="0 0 400 250" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-auto">
+              <!-- Grid background -->
+              <rect width="400" height="250" rx="10" fill="#f8fafc"/>
+              <line x1="200" y1="20" x2="200" y2="230" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="4 4"/>
+              
+              <!-- Izquierda: Mirar -->
+              <circle cx="100" cy="90" r="30" fill="#f1f5f9" stroke="#993921" stroke-width="3"/>
+              <path d="M85 90 H115" stroke="#993921" stroke-width="3"/>
+              <text x="100" y="150" fill="#244b5a" font-weight="bold" font-size="16" text-anchor="middle">Mirar Simple</text>
+              <text x="100" y="175" fill="#64748b" font-size="12" text-anchor="middle">Sin atención profunda</text>
+              
+              <!-- Derecha: Observar -->
+              <circle cx="300" cy="90" r="30" fill="#f0f8ff" stroke="#db6015" stroke-width="3"/>
+              <path d="M285 90 Q300 110 315 90" stroke="#db6015" stroke-width="3" fill="none"/>
+              <circle cx="300" cy="90" r="8" fill="#244b5a"/>
+              <!-- Rayos de análisis -->
+              <path d="M335 75 L350 70" stroke="#f7be00" stroke-width="3" stroke-linecap="round"/>
+              <path d="M335 105 L350 110" stroke="#f7be00" stroke-width="3" stroke-linecap="round"/>
+              <text x="300" y="150" fill="#244b5a" font-weight="bold" font-size="16" text-anchor="middle">Observar Activo</text>
+              <text x="300" y="175" fill="#64748b" font-size="12" text-anchor="middle">Análisis con sentidos</text>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 6️⃣ EXPLORACIÓN VISUAL ==================== -->
+      <section id="slide-6" class="slide slide-hidden flex-col justify-center space-y-4 w-full h-full">
+        <h2 class="text-2xl md:text-3.5xl font-extrabold text-escolarisAzul border-l-8 border-escolarisNaranja pl-4">Exploración Visual: En el Estanque</h2>
+        <p class="text-gray-600 text-sm md:text-base text-center w-full">Haz clic en los círculos parpadeantes para realizar observaciones científicas del entorno:</p>
+
+        <div class="relative w-full max-w-2xl mx-auto aspect-[16/9] bg-sky-200 rounded-2xl border-4 border-escolarisAzul overflow-hidden shadow-lg">
+          <!-- Paisaje de Estanque SVG -->
+          <svg viewBox="0 0 800 450" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+            <!-- Cielo y Sol -->
+            <circle cx="700" cy="80" r="40" fill="#f7be00"/>
+            <!-- Agua Estanque -->
+            <path d="M0 250 Q200 200 400 250 T800 250 L800 450 L0 450 Z" fill="#38bdf8"/>
+            <path d="M0 290 Q300 270 500 310 T800 290 L800 450 L0 450 Z" fill="#0284c7"/>
+            <!-- Planta acuática / Flor de Loto -->
+            <path d="M200 250 C180 220 220 220 200 250" fill="#db6015"/>
+            <!-- Rana sobre hoja -->
+            <ellipse cx="400" cy="270" rx="60" ry="15" fill="#16a34a"/>
+            <circle cx="400" cy="255" r="20" fill="#22c55e"/>
+            <circle cx="392" cy="250" r="4" fill="#000"/>
+            <circle cx="408" cy="250" r="4" fill="#000"/>
+          </svg>
+
+          <!-- Hotspot 1: Sol -->
+          <button onclick="triggerHotspot('Sol', 'Cualitativa: El sol emite luz amarilla-dorada muy brillante. Cuantitativa: Hay un solo sol en el cielo del estanque.')" class="absolute top-[10%] right-[10%] w-8 h-8 rounded-full bg-white/70 border-2 border-escolarisNaranja animate-ping cursor-pointer focus:outline-none flex items-center justify-center font-bold text-escolarisAzul"></button>
+          <button onclick="triggerHotspot('Sol', 'Cualitativa: El sol emite luz amarilla-dorada muy brillante. Cuantitativa: Hay un solo sol en el cielo del estanque.')" class="absolute top-[10%] right-[10%] w-8 h-8 rounded-full bg-white border-2 border-escolarisNaranja cursor-pointer focus:outline-none flex items-center justify-center font-bold text-escolarisAzul">1</button>
+
+          <!-- Hotspot 2: Rana -->
+          <button onclick="triggerHotspot('La Rana', 'Cualitativa: Es de color verde claro y su piel se ve lisa y húmeda. Cuantitativa: Mide aproximadamente 8 centímetros de largo.')" class="absolute top-[52%] left-[48%] w-8 h-8 rounded-full bg-white/70 border-2 border-escolarisNaranja animate-ping cursor-pointer focus:outline-none flex items-center justify-center font-bold text-escolarisAzul"></button>
+          <button onclick="triggerHotspot('La Rana', 'Cualitativa: Es de color verde claro y su piel se ve lisa y húmeda. Cuantitativa: Mide aproximadamente 8 centímetros de largo.')" class="absolute top-[52%] left-[48%] w-8 h-8 rounded-full bg-white border-2 border-escolarisNaranja cursor-pointer focus:outline-none flex items-center justify-center font-bold text-escolarisAzul">2</button>
+
+          <!-- Hotspot 3: Flor -->
+          <button onclick="triggerHotspot('Flor acuática', 'Cualitativa: Tiene pétalos con tonos rojos y naranjas vibrantes. Cuantitativa: Hay 1 flor abierta flotando sobre el estanque.')" class="absolute top-[52%] left-[23%] w-8 h-8 rounded-full bg-white/70 border-2 border-escolarisNaranja animate-ping cursor-pointer focus:outline-none flex items-center justify-center font-bold text-escolarisAzul"></button>
+          <button onclick="triggerHotspot('Flor acuática', 'Cualitativa: Tiene pétalos con tonos rojos y naranjas vibrantes. Cuantitativa: Hay 1 flor abierta flotando sobre el estanque.')" class="absolute top-[52%] left-[23%] w-8 h-8 rounded-full bg-white border-2 border-escolarisNaranja cursor-pointer focus:outline-none flex items-center justify-center font-bold text-escolarisAzul">3</button>
+        </div>
+
+        <div id="hotspot-feedback" class="bg-escolarisAzul text-white rounded-xl p-4 text-center max-w-xl mx-auto h-20 flex flex-col justify-center items-center shadow-md">
+          <p class="font-bold text-escolarisAmarillo text-sm md:text-base" id="hotspot-title">¡Zona de Exploración!</p>
+          <p class="text-xs md:text-sm" id="hotspot-desc">Toca cualquiera de los números del estanque para revelar los datos.</p>
+        </div>
+      </section>
+
+      <!-- ==================== 7️⃣ ACTIVIDAD DE COMPRENSIÓN ==================== -->
+      <section id="slide-7" class="slide slide-hidden flex-col justify-center space-y-4 w-full h-full">
+        <h2 class="text-2xl md:text-3.5xl font-extrabold text-escolarisAzul border-l-8 border-escolarisNaranja pl-4">Actividad 1: El Desafío del Termómetro</h2>
+        <p class="text-gray-600 text-sm md:text-base">Lee con atención el siguiente caso práctico escolar y selecciona la respuesta correcta:</p>
+
+        <div class="bg-white p-5 rounded-2xl shadow-md border-t-4 border-escolarisNaranja w-full max-w-2xl mx-auto space-y-4">
+          <p class="font-bold text-escolarisAzul text-sm md:text-base">
+            "Durante un experimento en la clase online del Colegio Escolaris, un estudiante mide la temperatura del agua de un vaso y anota en su cuaderno: <span class="text-escolarisRojo">El agua está a 37 grados centígrados</span>."
+          </p>
+          <p class="text-gray-600 text-sm">¿Qué tipo de observación acaba de registrar el estudiante?</p>
+          
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+            <button onclick="answerQuestion(1, false, '¡Casi lo tienes! El estudiante está reportando un número exacto (37 grados), no solo una descripción de si está caliente o fría.')" class="w-full text-left p-3.5 rounded-xl border-2 border-gray-100 hover:border-escolarisNaranja hover:bg-orange-50 font-semibold text-escolarisAzul transition text-sm">
+              A) Observación Cualitativa
+            </button>
+            <button onclick="answerQuestion(1, true, '¡Espectacular! Al incluir un número preciso (37) obtenido mediante un instrumento (termómetro), es una observación cuantitativa.')" class="w-full text-left p-3.5 rounded-xl border-2 border-gray-100 hover:border-escolarisNaranja hover:bg-orange-50 font-semibold text-escolarisAzul transition text-sm">
+              B) Observación Cuantitativa
+            </button>
+          </div>
+        </div>
+
+        <!-- Feedback Overlay Integrado para la Pregunta -->
+        <div id="quiz-feedback-1" class="hidden bg-emerald-50 border-2 border-emerald-500 rounded-xl p-4 text-center max-w-xl mx-auto">
+          <p class="font-bold text-emerald-800 text-sm md:text-base" id="qf-title-1">Retroalimentación</p>
+          <p class="text-xs md:text-sm text-emerald-700 mt-1" id="qf-desc-1">Mensaje de respuesta.</p>
+          <button id="qf-btn-1" class="mt-3 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-1.5 px-4 rounded-lg text-xs transition">Intentar de nuevo</button>
+        </div>
+      </section>
+
+      <!-- ==================== 8️⃣ JUEGO EDUCATIVO ==================== -->
+      <section id="slide-8" class="slide slide-hidden flex-col justify-center space-y-4 w-full h-full">
+        <h2 class="text-2xl md:text-3.5xl font-extrabold text-escolarisAzul border-l-8 border-escolarisNaranja pl-4">Mini Juego: Clasificador Científico</h2>
+        <p class="text-gray-600 text-sm md:text-base">Clasifica el siguiente dato científico seleccionando el contenedor correcto:</p>
+
+        <!-- Elemento a clasificar -->
+        <div id="game-item-box" class="bg-white px-8 py-5 rounded-2xl border-4 border-dashed border-escolarisAmarillo shadow-md text-center max-w-md mx-auto space-y-2">
+          <span class="text-xs uppercase tracking-wider font-bold text-escolarisNaranja">Dato actual a clasificar:</span>
+          <p id="game-current-text" class="text-xl md:text-2xl font-black text-escolarisAzul">"Pesa 12 kilogramos"</p>
+        </div>
+
+        <!-- Contenedores seleccionables mediante Clic/Tap (Perfecto para iPads) -->
+        <div class="grid grid-cols-2 gap-4 w-full max-w-md mx-auto">
+          <button onclick="playClassification('Cualitativo')" class="bg-escolarisNaranja hover:bg-orange-700 text-white font-bold p-5 rounded-2xl transition shadow-lg transform hover:-translate-y-1 text-center flex flex-col items-center justify-center gap-2">
+            <i class="fa-solid fa-tags text-xl"></i>
+            <span class="text-xs md:text-sm">¿Es Cualitativo? (Cualidades)</span>
+          </button>
+          <button onclick="playClassification('Cuantitativo')" class="bg-escolarisAzul hover:bg-slate-700 text-white font-bold p-5 rounded-2xl transition shadow-lg transform hover:-translate-y-1 text-center flex flex-col items-center justify-center gap-2">
+            <i class="fa-solid fa-calculator text-xl"></i>
+            <span class="text-xs md:text-sm">¿Es Cuantitativo? (Cantidades)</span>
+          </button>
+        </div>
+
+        <!-- Mensajes del juego -->
+        <div id="game-feedback" class="bg-white border-2 border-escolarisAmarillo rounded-xl p-3 text-center max-w-md mx-auto h-12 flex items-center justify-center text-xs md:text-sm font-semibold text-escolarisAzul">
+          ¡Selecciona una opción para clasificar el dato!
+        </div>
+      </section>
+
+      <!-- ==================== 9️⃣ APLICACIÓN PRÁCTICA ==================== -->
+      <section id="slide-9" class="slide slide-hidden flex-col justify-center space-y-4 w-full h-full">
+        <h2 class="text-2xl md:text-3.5xl font-extrabold text-escolarisAzul border-l-8 border-escolarisNaranja pl-4">Caso Real: El Misterio del Jardín</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 w-full max-w-4xl items-center">
+          <div class="space-y-4 text-sm md:text-base text-gray-700">
+            <p class="font-medium">
+              Estás en el jardín de tu casa y encuentras una roca extraña que brilla débilmente de noche y se siente un poco áspera.
+            </p>
+            <p class="bg-white p-3 rounded-xl border-l-4 border-escolarisRojo text-xs md:text-sm font-semibold">
+              ¿Cuál de estas observaciones representa un dato cuantitativo valioso para reportar a tus profesores del Colegio Escolaris?
+            </p>
+            
+            <div class="space-y-2">
+              <button onclick="answerQuestion(2, false, '¡Casi! Que brille débilmente describe una cualidad visual, por lo tanto es una observación cualitativa.')" class="w-full text-left p-3 rounded-lg border-2 border-gray-100 hover:border-escolarisNaranja hover:bg-orange-50 font-semibold text-escolarisAzul transition text-xs md:text-sm">
+                A) "La roca brilla débilmente en la oscuridad"
+              </button>
+              <button onclick="answerQuestion(2, true, '¡Brillante! Utilizar una balanza de cocina para registrar el peso exacto (250 gramos) es un dato cuantitativo impecable.')" class="w-full text-left p-3 rounded-lg border-2 border-gray-100 hover:border-escolarisNaranja hover:bg-orange-50 font-semibold text-escolarisAzul transition text-xs md:text-sm">
+                B) "La roca tiene un peso neto de 250 gramos"
+              </button>
+              <button onclick="answerQuestion(2, false, '¡Oh no! Sentir la roca áspera depende de tu sentido del tacto sin métricas exactas, por lo que es un dato cualitativo.')" class="w-full text-left p-3 rounded-lg border-2 border-gray-100 hover:border-escolarisNaranja hover:bg-orange-50 font-semibold text-escolarisAzul transition text-xs md:text-sm">
+                C) "La superficie exterior se siente áspera"
+              </button>
+            </div>
+          </div>
+
+          <!-- Ilustración de la Roca Misteriosa -->
+          <div class="flex justify-center">
+            <svg class="w-48 h-48 md:w-64 md:h-64" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="100" cy="100" r="80" fill="#244b5a" fill-opacity="0.1"/>
+              <!-- Roca -->
+              <path d="M60 140 L40 100 L70 50 L120 40 L160 80 L150 130 L100 150 Z" fill="#993921" stroke="#244b5a" stroke-width="6" stroke-linejoin="round"/>
+              <!-- Brillo sutil -->
+              <circle cx="80" cy="70" r="4" fill="#f7be00"/>
+              <circle cx="120" cy="100" r="3" fill="#f7be00"/>
+              <circle cx="100" cy="120" r="5" fill="#f7be00" class="animate-pulse"/>
+              <path d="M70 50 L100 150" stroke="#244b5a" stroke-width="2" stroke-dasharray="2 2"/>
+              <!-- Balanza -->
+              <rect x="70" y="155" width="60" height="8" rx="2" fill="#244b5a"/>
+              <text x="100" y="175" fill="#db6015" font-weight="black" font-size="12" text-anchor="middle">250g</text>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Feedback Overlay Integrado para la Pregunta -->
+        <div id="quiz-feedback-2" class="hidden bg-emerald-50 border-2 border-emerald-500 rounded-xl p-4 text-center max-w-xl mx-auto">
+          <p class="font-bold text-emerald-800 text-sm md:text-base" id="qf-title-2">Retroalimentación</p>
+          <p class="text-xs md:text-sm text-emerald-700 mt-1" id="qf-desc-2">Mensaje de respuesta.</p>
+          <button id="qf-btn-2" class="mt-3 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-1.5 px-4 rounded-lg text-xs transition">Intentar de nuevo</button>
+        </div>
+      </section>
+
+      <!-- ==================== 🔟 REPASO FINAL ==================== -->
+      <section id="slide-10" class="slide slide-hidden flex-col justify-center space-y-4 w-full h-full">
+        <h2 class="text-2xl md:text-3.5xl font-extrabold text-escolarisAzul border-l-8 border-escolarisNaranja pl-4">Repaso Final Veloz</h2>
+        <p class="text-gray-600 text-sm md:text-base">Demuestra lo que has retenido respondiendo la siguiente pregunta clave:</p>
+
+        <div class="bg-white p-5 rounded-2xl shadow-md border-t-4 border-escolarisNaranja w-full max-w-2xl mx-auto space-y-4">
+          <p class="font-bold text-escolarisAzul text-sm md:text-base">
+            ¿Por qué los científicos utilizan herramientas como lupas, microscopios y reglas en lugar de confiar únicamente en sus propios ojos?
+          </p>
+          
+          <div class="space-y-2">
+            <button onclick="answerQuestion(3, false, '¡Piensa un poco más! Las herramientas no son para verse profesionales, tienen un rol directo con la recolección exacta de datos.')" class="w-full text-left p-3 rounded-lg border-2 border-gray-100 hover:border-escolarisNaranja hover:bg-orange-50 font-semibold text-escolarisAzul transition text-xs md:text-sm">
+              A) Porque hace que los laboratorios escolares luzcan modernos.
+            </button>
+            <button onclick="answerQuestion(3, true, '¡Extraordinario! Las herramientas extienden la capacidad natural de nuestros sentidos, permitiendo registrar datos que el ojo humano no captaría solo.')" class="w-full text-left p-3 rounded-lg border-2 border-gray-100 hover:border-escolarisNaranja hover:bg-orange-50 font-semibold text-escolarisAzul transition text-xs md:text-sm">
+              B) Para expandir el poder de nuestros sentidos y obtener datos medibles y confiables.
+            </button>
+            <button onclick="answerQuestion(3, false, '¡No del todo! El método científico requiere observación directa incluso si usas herramientas robóticas.')" class="w-full text-left p-3 rounded-lg border-2 border-gray-100 hover:border-escolarisNaranja hover:bg-orange-50 font-semibold text-escolarisAzul transition text-xs md:text-sm">
+              C) Para evitar tener que observar los objetos directamente.
+            </button>
+          </div>
+        </div>
+
+        <!-- Feedback Overlay Integrado para la Pregunta -->
+        <div id="quiz-feedback-3" class="hidden bg-emerald-50 border-2 border-emerald-500 rounded-xl p-4 text-center max-w-xl mx-auto">
+          <p class="font-bold text-emerald-800 text-sm md:text-base" id="qf-title-3">Retroalimentación</p>
+          <p class="text-xs md:text-sm text-emerald-700 mt-1" id="qf-desc-3">Mensaje de respuesta.</p>
+          <button id="qf-btn-3" class="mt-3 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-1.5 px-4 rounded-lg text-xs transition">Intentar de nuevo</button>
+        </div>
+      </section>
+
+      <!-- ==================== 1️⃣1️⃣ METACOGNICIÓN ==================== -->
+      <section id="slide-11" class="slide slide-hidden flex-col justify-center space-y-6 w-full h-full">
+        <h2 class="text-2xl md:text-3.5xl font-extrabold text-escolarisAzul border-l-8 border-escolarisNaranja pl-4">Bitácora de Reflexión</h2>
+        <p class="text-gray-600 text-sm md:text-base">Toma un momento para reflexionar sobre lo que has aprendido hoy y haz clic en las preguntas para meditar:</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 w-full max-w-4xl mx-auto">
+          <!-- Pregunta 1 -->
+          <div onclick="this.classList.toggle('bg-orange-100')" class="bg-white p-5 rounded-2xl border-t-4 border-escolarisNaranja shadow-md cursor-pointer transition text-center space-y-2">
+            <div class="w-10 h-10 rounded-full bg-orange-50 text-escolarisNaranja flex items-center justify-center mx-auto text-lg"><i class="fa-solid fa-lightbulb"></i></div>
+            <h4 class="font-bold text-escolarisAzul text-sm">¿Qué aprendí hoy?</h4>
+            <p class="text-xs text-gray-500">¿Logré entender claramente la diferencia entre datos descriptivos y mediciones numéricas?</p>
+          </div>
+          <!-- Pregunta 2 -->
+          <div onclick="this.classList.toggle('bg-yellow-100')" class="bg-white p-5 rounded-2xl border-t-4 border-escolarisAmarillo shadow-md cursor-pointer transition text-center space-y-2">
+            <div class="w-10 h-10 rounded-full bg-yellow-50 text-escolarisAmarillo flex items-center justify-center mx-auto text-lg"><i class="fa-solid fa-circle-question"></i></div>
+            <h4 class="font-bold text-escolarisAzul text-sm">¿Cómo lo aprendí?</h4>
+            <p class="text-xs text-gray-500">¿Me resultó útil explorar los elementos interactivos del estanque virtual?</p>
+          </div>
+          <!-- Pregunta 3 -->
+          <div onclick="this.classList.toggle('bg-red-100')" class="bg-white p-5 rounded-2xl border-t-4 border-escolarisRojo shadow-md cursor-pointer transition text-center space-y-2">
+            <div class="w-10 h-10 rounded-full bg-red-50 text-escolarisRojo flex items-center justify-center mx-auto text-lg"><i class="fa-solid fa-seedling"></i></div>
+            <h4 class="font-bold text-escolarisAzul text-sm">¿Para qué me sirve?</h4>
+            <p class="text-xs text-gray-500">¿Cómo puedo aplicar la observación para resolver problemas reales en mi hogar?</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 1️⃣2️⃣ CIERRE Y RECONOCIMIENTO ==================== -->
+      <section id="slide-12" class="slide slide-hidden flex-col items-center justify-center text-center space-y-6 w-full h-full">
+        <div class="space-y-2">
+          <span class="text-escolarisAmarillo font-black tracking-widest text-sm uppercase bg-escolarisAzul px-6 py-2 rounded-full border border-escolarisAmarillo">¡MISIÓN CUMPLIDA!</span>
+          <h1 class="text-3xl md:text-5xl font-black text-escolarisAzul">¡Felicidades, Científico!</h1>
+          <p class="text-escolarisNaranja font-bold text-sm md:text-lg">Has completado con éxito la Lección 21 sobre La Observación</p>
+        </div>
+
+        <!-- Sello de Logro -->
+        <div class="w-32 h-32 md:w-44 md:h-44">
+          <svg viewBox="0 0 100 100" class="w-full h-full mx-auto" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="50" cy="50" r="45" fill="#f7be00" stroke="#244b5a" stroke-width="4"/>
+            <circle cx="50" cy="50" r="38" fill="#db6015"/>
+            <!-- Estrellas -->
+            <path d="M50 25 L53 32 L60 32 L55 37 L57 44 L50 40 L43 44 L45 37 L40 32 L47 32 Z" fill="#f7be00"/>
+            <text x="50" y="60" fill="#ffffff" font-weight="black" font-size="10" text-anchor="middle" letter-spacing="1">LOGRO</text>
+            <text x="50" y="72" fill="#244b5a" font-weight="black" font-size="7" text-anchor="middle">ESCOLARIS</text>
+          </svg>
+        </div>
+
+        <p class="text-gray-600 text-xs md:text-sm max-w-md font-medium">
+          Ahora posees la herramienta más poderosa del conocimiento científico. ¡Mantén siempre encendida tu curiosidad escolar!
+        </p>
+      </section>
+
+    </main>
+
+    <!-- Barra de Navegación Lateral e Indicadores Inferiores -->
+    <footer class="bg-slate-100 px-8 py-3.5 flex justify-between items-center border-t border-gray-200 z-10">
+      
+      <!-- Flecha Lateral Izquierda -->
+      <button id="prev-btn" onclick="prevSlide()" class="w-12 h-12 rounded-full bg-escolarisAzul hover:bg-escolarisNaranja text-white flex items-center justify-center transition disabled:opacity-30 disabled:pointer-events-none shadow-md">
+        <i class="fa-solid fa-arrow-left text-xl"></i>
+      </button>
+
+      <!-- Indicador de Páginas / Progreso -->
+      <div class="flex items-center gap-2">
+        <span id="slide-indicator" class="text-xs md:text-sm font-bold text-escolarisAzul bg-white px-3.5 py-1.5 rounded-full shadow-inner border border-gray-200">
+          Diapositiva 1 / 12
+        </span>
+      </div>
+
+      <!-- Flecha Lateral Derecha -->
+      <button id="next-btn" onclick="nextSlide()" class="w-12 h-12 rounded-full bg-escolarisAzul hover:bg-escolarisNaranja text-white flex items-center justify-center transition disabled:opacity-30 disabled:pointer-events-none shadow-md">
+        <i class="fa-solid fa-arrow-right text-xl"></i>
+      </button>
+
+    </footer>
+
+  </div>
+
+  <!-- LÓGICA DE JUEGOS Y CONTROL DE NAVEGACIÓN -->
+  <script>
+    let currentSlide = 1;
+    const totalSlides = 12;
+
+    // Actualiza la visualización de la diapositiva actual
+    function updateSlides() {
+      for (let i = 1; i <= totalSlides; i++) {
+        const slide = document.getElementById(`slide-${i}`);
+        if (i === currentSlide) {
+          slide.classList.remove('slide-hidden');
+          slide.classList.add('slide-active');
+        } else {
+          slide.classList.remove('slide-active');
+          slide.classList.add('slide-hidden');
+        }
+      }
+
+      // Habilitar o deshabilitar botones extremos
+      document.getElementById('prev-btn').disabled = (currentSlide === 1);
+      document.getElementById('next-btn').disabled = (currentSlide === totalSlides);
+
+      // Actualizar el indicador de texto
+      document.getElementById('slide-indicator').innerText = `Pág. ${currentSlide} / ${totalSlides}`;
+    }
+
+    // Funciones para avanzar y retroceder
+    function nextSlide() {
+      if (currentSlide < totalSlides) {
+        currentSlide++;
+        updateSlides();
+      }
+    }
+
+    function prevSlide() {
+      if (currentSlide > 1) {
+        currentSlide--;
+        updateSlides();
+      }
+    }
+
+    // Eventos de teclado para facilitar pruebas de navegación en computadoras
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight') nextSlide();
+      if (e.key === 'ArrowLeft') prevSlide();
+    });
+
+    // --- 3️⃣ LÓGICA ACTIVACIÓN CONOCIMIENTOS PREVIOS ---
+    function revealSensory(sense, message) {
+      const display = document.getElementById('sensory-feedback');
+      display.innerText = message;
+      display.className = "bg-orange-50 border-2 border-escolarisNaranja rounded-xl p-4 text-center text-escolarisAzul font-semibold max-w-xl mx-auto h-16 flex items-center justify-center animate-pulse";
+      setTimeout(() => {
+        display.classList.remove('animate-pulse');
+      }, 500);
+    }
+
+    // --- 4️⃣ LÓGICA TARJETAS ---
+    function toggleCard(cardElement) {
+      cardElement.classList.toggle('bg-orange-50');
+    }
+
+    // --- 6️⃣ LÓGICA EXPLORACIÓN VISUAL (HOTSPOTS) ---
+    function triggerHotspot(title, description) {
+      document.getElementById('hotspot-title').innerText = `Observación: ${title}`;
+      document.getElementById('hotspot-desc').innerText = description;
+      const display = document.getElementById('hotspot-feedback');
+      display.className = "bg-escolarisNaranja text-white rounded-xl p-4 text-center max-w-xl mx-auto h-20 flex flex-col justify-center items-center shadow-lg transition duration-300 scale-105";
+      setTimeout(() => {
+        display.className = "bg-escolarisNaranja text-white rounded-xl p-4 text-center max-w-xl mx-auto h-20 flex flex-col justify-center items-center shadow-lg transition duration-300 scale-100";
+      }, 300);
+    }
+
+    // --- 7️⃣ , 9️⃣ , 🔟 LÓGICA DE PREGUNTAS CON RETROALIMENTACIÓN INTEGRADA ---
+    function answerQuestion(quizId, isCorrect, feedbackMessage) {
+      const feedbackDiv = document.getElementById(`quiz-feedback-${quizId}`);
+      const titleElement = document.getElementById(`qf-title-${quizId}`);
+      const descElement = document.getElementById(`qf-desc-${quizId}`);
+      const btnElement = document.getElementById(`qf-btn-${quizId}`);
+
+      feedbackDiv.classList.remove('hidden');
+
+      if (isCorrect) {
+        // Correcta
+        feedbackDiv.className = "mt-4 bg-emerald-50 border-2 border-emerald-500 rounded-xl p-4 text-center max-w-xl mx-auto animate-bounce";
+        titleElement.innerText = "¡Excelente Respuesta!";
+        titleElement.className = "font-bold text-emerald-800 text-sm md:text-base";
+        descElement.innerText = feedbackMessage;
+        descElement.className = "text-xs md:text-sm text-emerald-700 mt-1";
+        btnElement.innerText = "Siguiente Diapositiva ➡️";
+        btnElement.className = "mt-3 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-1.5 px-4 rounded-lg text-xs transition";
+        btnElement.onclick = function() {
+          feedbackDiv.classList.add('hidden');
+          nextSlide();
+        };
+      } else {
+        // Incorrecta
+        feedbackDiv.className = "mt-4 bg-red-50 border-2 border-red-400 rounded-xl p-4 text-center max-w-xl mx-auto animate-shake";
+        titleElement.innerText = "Inténtalo nuevamente";
+        titleElement.className = "font-bold text-red-800 text-sm md:text-base";
+        descElement.innerText = feedbackMessage;
+        descElement.className = "text-xs md:text-sm text-red-700 mt-1";
+        btnElement.innerText = "Volver a Intentar 🔄";
+        btnElement.className = "mt-3 bg-red-600 hover:bg-red-700 text-white font-bold py-1.5 px-4 rounded-lg text-xs transition";
+        btnElement.onclick = function() {
+          feedbackDiv.classList.add('hidden');
+        };
+      }
+    }
+
+    // --- 8️⃣ LÓGICA MINI JUEGO CLASIFICADOR ---
+    const gameItems = [
+      { text: '"Pesa 12 kilogramos"', type: 'Cuantitativo' },
+      { text: '"Las plumas son suaves"', type: 'Cualitativo' },
+      { text: '"Mide 3 metros"', type: 'Cuantitativo' },
+      { text: '"Huele a menta fresca"', type: 'Cualitativo' },
+      { text: '"Hay 8 manzanas rojas"', type: 'Cuantitativo' }
+    ];
+    let currentGameIndex = 0;
+
+    function playClassification(chosenType) {
+      const currentItem = gameItems[currentGameIndex];
+      const feedbackDiv = document.getElementById('game-feedback');
+
+      if (chosenType === currentItem.type) {
+        feedbackDiv.innerText = "¡Fantástico! Clasificaste correctamente el dato.";
+        feedbackDiv.className = "bg-emerald-100 border-2 border-emerald-500 text-emerald-800 rounded-xl p-3 text-center max-w-md mx-auto h-12 flex items-center justify-center text-xs md:text-sm font-semibold animate-pulse";
+        
+        // Pasar al siguiente elemento del juego después de un segundo sutil
+        setTimeout(() => {
+          currentGameIndex = (currentGameIndex + 1) % gameItems.length;
+          document.getElementById('game-current-text').innerText = gameItems[currentGameIndex].text;
+          feedbackDiv.innerText = "¡Siguiente dato listo! Elige el contenedor correcto.";
+          feedbackDiv.className = "bg-white border-2 border-escolarisAmarillo rounded-xl p-3 text-center max-w-md mx-auto h-12 flex items-center justify-center text-xs md:text-sm font-semibold text-escolarisAzul";
+        }, 1500);
+
+      } else {
+        feedbackDiv.innerText = "¡Uy! Recuerda: Cuantitativo usa números y Cualitativo describe cualidades.";
+        feedbackDiv.className = "bg-red-100 border-2 border-red-500 text-red-800 rounded-xl p-3 text-center max-w-md mx-auto h-12 flex items-center justify-center text-xs md:text-sm font-semibold";
+      }
+    }
+
+    // Inicializar diapositivas al cargar la página
+    window.onload = function() {
+      updateSlides();
+    };
+  </script>
+</body>
+</html>
